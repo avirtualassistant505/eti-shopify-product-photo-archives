@@ -5,6 +5,8 @@ This repository keeps stable GitHub release pages for large ETI Shopify product 
 The release to look for is:
 
 - `shopify-product-photos-20260422-163725`
+- Release page:
+  `https://github.com/avirtualassistant505/eti-shopify-product-photo-archives/releases/tag/shopify-product-photos-20260422-163725`
 
 After downloading all release parts, reassemble them in PowerShell with:
 
